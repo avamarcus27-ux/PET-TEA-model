@@ -122,12 +122,11 @@ Because yield was derived from the feedstock numbers, the feedstock row matching
 - Arnal, G. et al. (2023). Assessment of four engineered PET degrading enzymes considering large-scale industrial applications. *ACS Catalysis* 13, 13156–13166. https://doi.org/10.1021/acscatal.3c02922
 
 ## How to run it
-
-[TO WRITE: Open in Colab link]
+https://colab.research.google.com/drive/1dKL87IbTkpqhbCePtS5zGrVrARbuX1kJ?usp=sharing
 
 ## About me
 
-I'm Ava Marcus, a bioengineering student at Northeastern University [TO ADD: year or expected graduation]. I'm interested in biofuels and in the microbiology of plastic-degrading microorganisms, and I built this model to understand what it would take for enzymatic recycling to compete economically with virgin plastic. I'm currently seeking co-op opportunities in research or engineering, particularly in sustainability and biotechnology.
+I'm Ava Marcus, a bioengineering student at Northeastern University 2029. I'm interested in biofuels and in the microbiology of plastic-degrading microorganisms, and I built this model to understand what it would take for enzymatic recycling to compete economically with virgin plastic. I'm currently seeking co-op opportunities in research or engineering, particularly in sustainability and biotechnology.
 
 - Research website: https://my-research-website.vercel.app/
 - LinkedIn / email: [TO ADD]
